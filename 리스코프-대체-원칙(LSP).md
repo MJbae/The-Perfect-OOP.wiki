@@ -1,3 +1,0 @@
-- LSP 요약: 인터페이스와 추상 클래스를 타입으로 하는 기본 구조에서 구현체만을 변경하여 기존 구조를 활용할 수 있다.
-- LSP 구현: '고객' 생성에 대한 HTTP 요청을 처리하는 컨트롤러에서 UserCreateService 인터페이스 타입을 대상으로 Service 컴포넌트에 대한 의존성을 주입 받고 있다.
-- 참고: [CustomerCreateController.java](https://github.com/MJbae/The-Perfect-OOP/blob/main/src/main/java/mj/oop/controller/CustomerListController.java)
