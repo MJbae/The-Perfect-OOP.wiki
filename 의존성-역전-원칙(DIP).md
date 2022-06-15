@@ -1,3 +1,3 @@
 - DIP 요약: 추상클래스나 인터페이스에 의존하여 구현체가 결합하여 유연한 설계가 되도록 함. 유연한 설계가 되면 변동가능성에 낮은 비용으로 대처가능하므로 유지보수 비용이 줄어듬.
 - DIP 구현: 'Product', 'User'에 대한 SpringMVC의 주요 컴포넌트는 모두 추상 클래스나 인터페이스로 정의되어 서로 결합되어 있음
-- 참고: 
+- 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml), [User UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#user-uml)
