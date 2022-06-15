@@ -1,2 +1,3 @@
-기존 구조를 변경하지 않고 확장이 가능하다
+- OCP 요약: 기존 구조에 대한 변경사항 없이 추가적인 객체를 생성함하여 기능의 확장이 가능하다. 기능의 확장에 따른 유지보수 비용을 최소화한다.
 - Product 기반의 구조에서 Chicken에 대한 상품 추가 시 기존 Beef나 Pork에 대한 수정이 필요없다
+- 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml)
