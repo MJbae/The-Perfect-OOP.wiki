@@ -1,1 +1,3 @@
-작은 단위의 인터페이스로 책임을 정의하고 각각의 인터페이스의 합성으로 객체의 역할을 구현한다
+- ISP 요약: 하나의 큰 인터페이스 보다는 작은 인터페이스를 복수개로 생성한다. 기능의 확장 시 작은 인터페이스의 결합으로 구현하는 것이 예상치 못한 확장에 낮은 유지보수 비용으로 대응할 수 있다. 
+- ISP 구현: 'Product', 'User'에 대한 SpringMVC의 주요 컴포넌트는 모두 하나의 책임을 정의한 인터페이스로 정의되어 있다.
+- 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml), [User UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#user-uml)
