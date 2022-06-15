@@ -1,8 +1,6 @@
 ## Product UML
-<img width="1199" alt="image" src="https://user-images.githubusercontent.com/16694346/173519982-1d7da472-d8f6-420e-a3eb-b0fe86a4a670.png">
-
+<img width="1252" alt="image" src="https://user-images.githubusercontent.com/16694346/173728913-1a3e1ff8-bd80-4198-a092-d465698a0f1d.png">
 ## User UML
-<img width="1304" alt="image" src="https://user-images.githubusercontent.com/16694346/173520051-f4fff011-92d0-44f6-beb2-98860a8bd91d.png">
-
+<img width="1416" alt="image" src="https://user-images.githubusercontent.com/16694346/173728961-edc9eaf4-b840-4ff0-9cd4-cb2694c5f2ce.png">
 ## Auth UML
-<img width="1095" alt="image" src="https://user-images.githubusercontent.com/16694346/173520118-1f8f7824-f404-4074-987f-0f30ecbb8f50.png">
+<img width="1080" alt="image" src="https://user-images.githubusercontent.com/16694346/173728992-139a6f2e-bd87-4203-bbdd-bff2a821f71d.png">
