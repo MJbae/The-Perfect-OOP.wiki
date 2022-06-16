@@ -5,8 +5,8 @@
 - 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml)
 
 ## 개방 폐쇄 원칙(OCP)
-- OCP 요약: 기존 구조에 대한 변경사항 없이 추가적인 객체를 생성함하여 기능의 확장이 가능하다. 기능의 확장에 따른 유지보수 비용을 최소화한다.
-- OCP 구현: Product 기반의 추상클래스, 인터페이스의 구조에서 Chicken에 대한 상품 추가 시 기존 Korean Beef나 YLD Pork에 대한 변경을 고려할 필요가 없다.
+- OCP 요약: 추상 객체 기반의 서비스 구조를 재사용하면서 기존 기능에 대한 변경사항 없이 기능의 확장이 가능하다. 기능의 확장에 대한 생산 비용이 최소화된다.
+- OCP 구현: Chicken에 대한 상품 추가 시 Product 기반의 추상 객체를 재사용하면서 기존 Korean Beef나 YLD Pork에 대한 변경을 고려할 필요가 없다.
 - 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml)
 
 ## 리스코프 대체 원칙(LSP)
@@ -20,6 +20,6 @@
 - 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml), [User UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#user-uml)
 
 ## 의존성 역전 원칙(DIP)
-- DIP 요약: 추상클래스나 인터페이스에 의존하여 구현체가 유연하게 결합해야 한다. 유연하게 결합되면 변동가능성에 낮은 비용으로 대처가능하므로 유지보수 비용이 줄어든다.
+- DIP 요약: 추상 객체에 의존하여 구현체가 유연하게 결합한다. 추상 객체 기반으로 결합되면 필요 시 전체 구조에서 필요한 부분에만 구현체를 바꿀 수 있기 때문에 유지보수 비용이 적게 든다.
 - DIP 구현: 'Product', 'User'에 대한 SpringMVC의 주요 컴포넌트는 모두 추상 클래스나 인터페이스로 정의되어 서로 결합되어 있다.
 - 참고: [Product UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#product-uml), [User UML](https://github.com/MJbae/The-Perfect-OOP/wiki/UML#user-uml)
